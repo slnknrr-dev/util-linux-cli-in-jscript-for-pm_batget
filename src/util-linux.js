@@ -1,5 +1,5 @@
 // util-linux: lsblk, lscpu, lsusb, lspci, last, mount, umount, blkid and dmesg for Windows, in JScript, on jslib.
-var PKG = "util-linux", VERSION = "0.2.0";
+var PKG = "util-linux", VERSION = "0.2.1";
 
 function table(rows, right) {
   var w = [], i, j, r = [];

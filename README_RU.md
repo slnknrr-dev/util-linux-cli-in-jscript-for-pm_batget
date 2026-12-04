@@ -5,7 +5,7 @@ lsblk, lscpu, lsusb, lspci, last, mount, umount, blkid и dmesg для Windows, 
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.2.0 |
+| version | 0.2.1 |
 | category | system |
 | bin | `blkid` `dmesg` `last` `lsblk` `lscpu` `lspci` `lsusb` `mount` `umount` |
 | src | `util-linux.js` `util-linux.wsf` |
