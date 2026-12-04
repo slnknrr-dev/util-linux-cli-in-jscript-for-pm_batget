@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package>
+<job id="blkid"><script language="JScript" src="..\..\.balib\jslib\jslib.js"/><script language="JScript" src="util-linux.js"/><script language="JScript">main("blkid");</script></job>
+<job id="dmesg"><script language="JScript" src="..\..\.balib\jslib\jslib.js"/><script language="JScript" src="util-linux.js"/><script language="JScript">main("dmesg");</script></job>
+<job id="last"><script language="JScript" src="..\..\.balib\jslib\jslib.js"/><script language="JScript" src="util-linux.js"/><script language="JScript">main("last");</script></job>
+<job id="lsblk"><script language="JScript" src="..\..\.balib\jslib\jslib.js"/><script language="JScript" src="util-linux.js"/><script language="JScript">main("lsblk");</script></job>
+<job id="lscpu"><script language="JScript" src="..\..\.balib\jslib\jslib.js"/><script language="JScript" src="util-linux.js"/><script language="JScript">main("lscpu");</script></job>
+<job id="lspci"><script language="JScript" src="..\..\.balib\jslib\jslib.js"/><script language="JScript" src="util-linux.js"/><script language="JScript">main("lspci");</script></job>
+<job id="lsusb"><script language="JScript" src="..\..\.balib\jslib\jslib.js"/><script language="JScript" src="util-linux.js"/><script language="JScript">main("lsusb");</script></job>
+<job id="mount"><script language="JScript" src="..\..\.balib\jslib\jslib.js"/><script language="JScript" src="util-linux.js"/><script language="JScript">main("mount");</script></job>
+<job id="umount"><script language="JScript" src="..\..\.balib\jslib\jslib.js"/><script language="JScript" src="util-linux.js"/><script language="JScript">main("umount");</script></job>
+</package>

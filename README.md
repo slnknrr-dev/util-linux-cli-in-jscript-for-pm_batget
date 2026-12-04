@@ -5,10 +5,11 @@ lsblk, lscpu, lsusb, lspci, last, mount, umount, blkid and dmesg for Windows, wi
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.0 |
+| version | 0.2.0 |
 | category | system |
 | bin | `blkid` `dmesg` `last` `lsblk` `lscpu` `lspci` `lsusb` `mount` `umount` |
-| asset | `blkid.bat` `dmesg.bat` `last.bat` `lsblk.bat` `lscpu.bat` `lspci.bat` `lsusb.bat` `mount.bat` `umount.bat` |
+| src | `util-linux.js` `util-linux.wsf` |
+| depends | `jslib` |
 | license | MIT |
 
 ```bat
@@ -23,7 +24,7 @@ umount Z:
 blkid -o value -s UUID C:
 ```
 
-All nine commands are in `src/util-linux.js`, on [jslib][]; CI packs each into one `.bat` file with [batpak][]. They read WMI and the System log; `mount` and `umount` call `net use`, `subst` and `mountvol`.
+All nine commands are in `src/util-linux.js`, on [jslib][]; batget installs the sources together with jslib; CI also packs each into one `.bat` file with [batpak][] for use without banix. They read WMI and the System log; `mount` and `umount` call `net use`, `subst` and `mountvol`.
 
 A package of [banix](https://github.com/slnknrr-dev/banix-system-in-batchfile-for-sysadmin), a Unix-like userland for Windows written in batch.
 
