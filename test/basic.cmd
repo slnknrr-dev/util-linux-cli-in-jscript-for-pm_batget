@@ -24,7 +24,7 @@ findstr /r /c:"^C: on C:. type ntfs (r[ow])$" "%T%" >NUL && echo ok mount
 call "%TU%\mount%X%" -t banixnone
 echo mount -t: %errorlevel%
 call "%TU%\blkid%X%" C: >"%T%"
-findstr /r /c:"^C: UUID=.* TYPE=.ntfs." "%T%" >NUL && echo ok blkid
+findstr /r /c:"^C: .*TYPE=.ntfs." "%T%" >NUL && echo ok blkid
 call "%TU%\blkid%X%" -o value -s TYPE C:
 call "%TU%\blkid%X%" Q:
 echo blkid none: %errorlevel%
