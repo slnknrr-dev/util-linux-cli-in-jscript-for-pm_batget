@@ -1,0 +1,21 @@
+ok lsblk header
+ok lsblk disk
+ok lsblk C:
+ok lsblk -f
+ok lsblk -J
+ok lscpu arch
+ok lscpu cpus
+ok lscpu order
+lsusb: 0
+lsusb -d none: 1
+lspci: 0
+ok mount
+mount -t: 0
+ok blkid
+ntfs
+blkid none: 2
+umount none: 32
+dmesg: 0
+ok last
+lsblk: unknown column: BOGUS
+rc 1
